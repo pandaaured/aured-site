@@ -4,7 +4,7 @@ published = 2026-12-14
 
 [extra]
 image = "/art/auredart85.png"
-artist = ""
+artist = "CreamyRoux"
 +++
 
 <!-- Write a description for this piece here. -->
