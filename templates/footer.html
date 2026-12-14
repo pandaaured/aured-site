@@ -1,0 +1,10 @@
+<footer>
+  {% if published and updated %}
+  <p>Published {{ published }}. Last modified {{ updated }}. Built on {{ built_at }} with aurssg version {{ ssg_version }}.</p>
+  {% elif published %}
+  <p>Published on {{ published }}. Built on {{ built_at }} with aurssg version {{ ssg_version }}.</p>
+  {% else %}
+  <p>Built on {{ built_at }} with aurssg version {{ ssg_version }}.</p>
+  {% endif %}
+</footer>
+

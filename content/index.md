@@ -1,18 +1,27 @@
 +++
 title = "Aured"
+author = "Aured"
+published = 2025-05-23
+updated = 2026-12-14
 +++
-<img src="/main/auredblep.png" alt="Aured Blep" style="border-radius: 8px; 
- display: block; margin: 0 auto;">
 
-You've reached the webpage of a blue panda named Aured! (he/they).
-To learn more about me, click the aptly named button above :)
+Welcome to my (he/they) site! Here you'll find all sorts of things that catch my interest
+or that I want to share. Now with 100% more Aero!
 
-# Fursona stats and reference
-- Primary color: `#5c9cd4`
-- Secondary color: `#ffffff`
-- Accent: `#184684`
-- Eyes: `#5e92bf`
-- Beans: `#e1afb6`
+Psst... check out this fun fact:
+```sml
+fun fact 0 = 1
+  | fact n = n * fact (n - 1)
+```
+You don't like that it's not tail recursive? Fine. You'll get that in the next update.
 
+I have the following colors: \
+`#5c9cd4` is my primary. \
+`#ffffff` is my secondary. \
+`#184684` is my accent. \
+`#5e92bf` is my eye color. \
+`#e1afb6` is the color of my beans.
+
+My ref :)
 <img src="/main/auredref1.png" alt="Aured's Ref Sheet" style="border-radius: 8px;
  display: block; margin: 0 auto;">

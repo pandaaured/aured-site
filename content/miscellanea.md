@@ -1,5 +1,8 @@
 +++
 title = "Miscellanea"
+author = "Aured"
+published = 2025-05-23
+updated = 2026-12-14
 +++
 
 # Sites I find interesting
@@ -12,8 +15,15 @@ title = "Miscellanea"
   recommend these enough. 
 - [Enclose horse](https://enclose.horse): a cool puzzle game where you attempt to enclose a horse
   in the greatest possible area.
-- [Hyena.website](https://zohfur.dog): a very cool website made by a furry! I love old web design
-  like this, it's incredibly creative and cool.
+
+# Furries
+- [Asher](https://asher.dog)
+- [Cendyne](https://cendyne.dev)
+- [Esker](https://esker.blue/)
+- [Kai](https://kaiman.blue)
+- [Nick](https://wah.blue/)
+- [Poly](https://wolfgirl.dev/) 
+- [Zohfur](https://zohfur.dog)
 
 # Resources
 As an undergraduate in mathematics and former course TA, I have spent much free

@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+
+{% block title %}{{ title }} — {{ site.title }}{% endblock %}
+
+{% block content %}
+<section class="art-info-box" aria-label="Artwork details">
+  <a class="aero-back-btn" href="/art/" aria-label="Back to Art" title="Back to Art">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+      <path d="M4.75 12L11.5 5.25L13.4 7.15L9.95 10.6H18.75V13.4H9.95L13.4 16.85L11.5 18.75Z" fill="currentColor" stroke="rgba(6, 28, 64, 0.45)" stroke-width="0.65" stroke-linejoin="round"/>
+    </svg>
+  </a>
+  <div class="art-info-body">
+    <h1 class="art-info-title">{{ title }}</h1>
+    {% if published or extra.artist %}
+    <p class="art-info-meta">
+      {% if published %}<time datetime="{{ published }}">{{ published }}</time>{% endif %}
+      {% if published and extra.artist %} · {% endif %}
+      {% if extra.artist %}By {{ extra.artist }}{% endif %}
+    </p>
+    {% endif %}
+    {% if content and content | striptags | trim != "" %}
+    <div class="art-info-notes content">
+      {{ content | safe }}
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+{% if extra.image %}
+{% set display = resize_image(path=extra.image, width=1400) %}
+<figure class="art-figure">
+  <a class="art-full-link" href="{{ extra.image }}" title="Open full-size image">
+    <img
+      src="{{ display.url }}"
+      width="{{ display.width }}"
+      height="{{ display.height }}"
+      decoding="async"
+      alt="{{ title }}"
+    >
+  </a>
+</figure>
+{% endif %}
+{% endblock %}

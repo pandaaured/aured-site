@@ -1,7 +1,8 @@
 +++
 title = "Planning my panel, part 2"
-date = 2025-06-21
+published = 2025-06-21
 author = "Aured"
+tags = ["furry", "anthrocon", "transit"]
 +++
 
 Happy 6/21! :3 

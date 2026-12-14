@@ -1,7 +1,8 @@
 +++
 title = "Planning my panel"
-date = 2025-06-01
+published = 2025-06-01
 author = "Aured"
+tags = ["furry", "anthrocon", "transit"]
 +++
 
 I was recently informed that the panel proposal I submitted for this year's

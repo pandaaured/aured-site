@@ -1,7 +1,8 @@
 +++
 title = "Fall Break Update"
-date = 2026-10-11
+published = 2026-10-11
 author = "Aured"
+tags = ["life"]
 +++
 
 Some people have said that the biggest test of a new routine is whether you

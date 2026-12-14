@@ -1,7 +1,8 @@
 +++
 title = "Seattle Retrospective"
-date = 2026-01-02
+published = 2026-01-02
 author = "Aured"
+tags = ["transit", "life", "seattle"]
 +++
 
 ## Overview

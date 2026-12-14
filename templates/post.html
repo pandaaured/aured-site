@@ -3,20 +3,33 @@
 {% block title %}{{ title }} — {{ site.title }}{% endblock %}
 
 {% block content %}
-<article>
-    <header>
-    <div class="page-header">
-        <div>
-            <h1>{{ title }}</h1>
-            <time datetime="{{ published }}">{{ published }}</time>
+<section class="post-header" aria-label="Post details">
+    <a class="aero-back-btn" href="/posts/" aria-label="Back to Blog" title="Back to Blog">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false">
+            <path d="M4.75 12L11.5 5.25L13.4 7.15L9.95 10.6H18.75V13.4H9.95L13.4 16.85L11.5 18.75Z" fill="currentColor" stroke="rgba(6, 28, 64, 0.45)" stroke-width="0.65" stroke-linejoin="round"/>
+        </svg>
+    </a>
+    <div class="post-header-body">
+        <h1 class="post-title">{{ title }}</h1>
+
+        <p class="post-meta">
+            Published <time datetime="{{ published }}">{{ published }}</time>
             {% if updated != published %}
-            <span>Updated <time datetime="{{ updated }}">{{ updated }}</time></span>
+            · Updated <time datetime="{{ updated }}">{{ updated }}</time>
             {% endif %}
-        </div>
-        <a href="/posts" class="back-btn">← back</a>
+        </p>
+
+        {% if tags %}
+        <ul class="post-tags" aria-label="Tags">
+            {% for tag in tags %}
+            <li><a class="post-tag" href="/tags/{{ tag | slugify }}/">{{ tag }}</a></li>
+            {% endfor %}
+        </ul>
+        {% endif %}
     </div>
-</header>
-    <hr class="content-divider">
+</section>
+
+<article>
     <div class="content">
         {{ content | safe }}
     </div>

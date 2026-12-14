@@ -1,7 +1,8 @@
 +++
 title = "Anthrocon 2026"
-date = 2026-07-07
+published = 2026-07-07
 author = "Aured"
+tags = ["furry", "transit"]
 +++
 
 To start, I wanted to thank all of my friends who I was able to
