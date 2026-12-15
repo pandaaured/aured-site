@@ -46,25 +46,25 @@ Very brief descriptions provided below for selected albums!
 - [_Oblivion With Bells_](https://en.wikipedia.org/wiki/Oblivion_with_Bells), Underworld, 2007
 - [_Velocifero_](https://en.wikipedia.org/wiki/Velocifero), Ladytron, 2008
 - [_You Will Never Know Why_](https://en.wikipedia.org/wiki/You_Will_Never_Know_Why), Sweet Trip, 2009
-- _Echoes_, Stellardrone, 2012
+- [_Echoes_](https://stellardrone.bandcamp.com/album/echoes), Stellardrone, 2012
 - [_Wallsocket_](https://en.wikipedia.org/wiki/Wallsocket), underscores, 2023
 
 ## Video Games
 
-- _Xenogears_, Square, 1998
-- _Halo: Combat Evolved_, Bungie, 2001
-- _Super Monkey Ball 2_, Amusement Vision, 2002 (GCN)
-- _Xenosaga Episode I: Der Wille zur Macht_, Monolith, 2002 (PS2)
-- _Halo 2_, Bungie, 2004
-- _Shadow of the Colossus_, Team Ico, 2005 (PS2)
-- _Xenosaga Episode III: Als Sprach Zarathustra_, Monolith, 2006 (PS2)
-- _Halo 3_, Bungie, 2007 (Xbox 360)
-- _Portal_, Valve, 2007 (Xbox 360)
-- _Space Invaders Extreme_, Taito, 2008 (NDS)
-- _Space Invaders Extreme 2_, Taito, 2009 (NDS)
-- _Demon's Souls_, From Software, 2009 (PS3)
-- _3D Dot Game Heroes_, From Software, 2009 (PS3)
-- _Halo: Reach_, Bungie, 2010 (Xbox 360)
-- _Portal 2_, Valve, 2011
+- [_Xenogears_](https://en.wikipedia.org/wiki/Xenogears) Square, 1998
+- [_Halo: Combat Evolved_](https://en.wikipedia.org/wiki/Halo:_Combat_Evolved), Bungie, 2001
+- [_Super Monkey Ball 2_](https://en.wikipedia.org/wiki/Super_Monkey_Ball_2), Amusement Vision, 2002 (GCN)
+- [_Xenosaga Episode I: Der Wille zur Macht_](https://en.wikipedia.org/wiki/Xenosaga_Episode_I), Monolith, 2002 (PS2)
+- [_Halo 2_](https://en.wikipedia.org/wiki/Halo_2), Bungie, 2004
+- [_Shadow of the Colossus_](https://en.wikipedia.org/wiki/Shadow_of_the_Colossus), Team Ico, 2005 (PS2)
+- [_Xenosaga Episode III: Als Sprach Zarathustra_](https://en.wikipedia.org/wiki/Xenosaga_Episode_III) Monolith, 2006 (PS2)
+- [_Halo 3_](https://en.wikipedia.org/wiki/Halo_3), Bungie, 2007 (Xbox 360)
+- [_Portal_](https://en.wikipedia.org/wiki/Portal_(video_game)) Valve, 2007 (Xbox 360)
+- [_Space Invaders Extreme_](https://en.wikipedia.org/wiki/Space_Invaders_Extreme), Taito, 2008 (NDS)
+- [_Space Invaders Extreme 2_](https://en.wikipedia.org/wiki/Space_Invaders_Extreme_2) Taito, 2009 (NDS)
+- [_Demon's Souls_](https://en.wikipedia.org/wiki/Demon%27s_Souls), From Software, 2009 (PS3)
+- [_3D Dot Game Heroes_](https://en.wikipedia.org/wiki/3D_Dot_Game_Heroes), From Software, 2009 (PS3)
+- [_Halo: Reach_](https://en.wikipedia.org/wiki/Halo:_Reach), Bungie, 2010 (Xbox 360)
+- [_Portal 2_](https://en.wikipedia.org/wiki/Portal_2), Valve, 2011
 
 
