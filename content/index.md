@@ -2,7 +2,7 @@
 title = "Aured"
 author = "Aured"
 published = 2025-05-23
-updated = 2026-12-14
+updated = 2026-12-16
 +++
 
 Welcome to my (he/they) site! Here you'll find all sorts of things that catch my interest
@@ -14,6 +14,12 @@ fun fact 0 = 1
   | fact n = n * fact (n - 1)
 ```
 You don't like that it's not tail recursive? Fine. You'll get that in the next update.
+
+While you're here... why not take a look at these sites? You may learn something cool!
+- [/blogroll](@/blogroll.md)
+
+The above site(s, pending a future update) are [slash pages](https://slashpages.net/). Credit
+goes to [Videah](https://videah.net/) for giving me this idea.
 
 I have the following colors: \
 `#5c9cd4` is my primary. \
