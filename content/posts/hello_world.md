@@ -1,8 +1,9 @@
 +++
 title = "My First Post"
-published = 2025-05-22
 author = "Aured"
-tags = ["life"]
+published = 2025-05-22
+updated = 2026-12-17
+tags = ["Life"]
 +++
 
 This is my first post on this site. Nice!

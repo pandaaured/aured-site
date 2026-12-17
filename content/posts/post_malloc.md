@@ -1,8 +1,9 @@
 +++
 title = "My long awaited post malloc update post!"
-published = 2025-11-06
 author = "Aured"
-tags = ["cs", "math", "malloc", "model theory", "life"]
+published = 2025-11-06
+updated = 2026-12-17
+tags = ["CS", "Math", "malloc", "Model Theory", "Life"]
 +++
 
 Hello from the other side! I spent a considerable amount of the time between October and now

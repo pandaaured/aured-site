@@ -1,8 +1,9 @@
 +++
 title = "YOU CAN SEE EVERYTHING"
-published = 2026-10-18
 author = "Aured"
-tags = ["life"]
+published = 2026-10-18
+updated = 2026-12-17
+tags = ["Life"]
 +++
 "I don't have anything to deceive you on, of course I'm not deceiving you.
 I'm engaging with you as a human being. Why would I deceive you?"

@@ -1,8 +1,9 @@
 +++
 title = "Summer 2026 Recap"
-published = 2026-09-28
 author = "Aured"
-tags = ["life", "furry", "anthrocon", "transit"]
+published = 2026-09-28
+updated = 2026-12-17
+tags = ["Life", "Furry", "Anthrocon", "Transit"]
 +++
 
 Hihi! Sorry for taking so long to write my next post, I have been quite busy!

@@ -1,8 +1,9 @@
 +++
 title = "Graduation"
-published = 2026-12-16
 author = "Aured"
-tags = ["life", "math", "computer science", "programming language theory", "AI"]
+published = 2026-12-16
+updated = 2026-12-17
+tags = ["Life", "Math", "CS", "PL Theory", "AI"]
 +++
 Hello again! 
 

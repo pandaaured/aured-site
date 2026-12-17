@@ -1,8 +1,9 @@
 +++
 title = "Panel retrospective"
-published = 2025-07-04
 author = "Aured"
-tags = ["furry", "anthrocon", "transit"]
+published = 2025-07-04
+updated = 2026-12-17
+tags = ["Furry", "Anthrocon", "Transit"]
 +++
 
 On July 4th, I finally was able to realize the event I had been building
