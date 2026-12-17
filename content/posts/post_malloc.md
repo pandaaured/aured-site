@@ -1,6 +1,7 @@
 +++
 title = "My long awaited post malloc update post!"
 author = "Aured"
+description = "What I've been up to lately."
 published = 2025-11-06
 updated = 2026-12-17
 tags = ["CS", "Math", "malloc", "Model Theory", "Life"]

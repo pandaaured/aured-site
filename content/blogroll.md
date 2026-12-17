@@ -1,8 +1,11 @@
 +++
 title = "Blogroll"
 author = "Aured"
+description = "A list of sites with blogs that I am fond of and encourage you to check out."
 published = 2025-12-16
+updated = 2026-12-17
 +++
+
 This is a collection of personal websites and blogs that I find informative and would recommend my
 friends read. I will periodically add or remove sites from this list. I will try my best to ensure
 that all sites present on this list have descriptions that accurately reflect the state of the site,

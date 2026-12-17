@@ -1,6 +1,7 @@
 +++
 title = "Anthrocon 2026"
 author = "Aured"
+description = "Summary of my AC26."
 published = 2026-07-07
 updated = 2026-12-17
 tags = ["Furry", "Transit"]

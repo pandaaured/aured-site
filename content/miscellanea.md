@@ -1,18 +1,12 @@
 +++
 title = "Miscellanea"
 author = "Aured"
+description = "Anything else udner the sun."
 published = 2025-05-23
-updated = 2026-12-14
+updated = 2026-12-17
 +++
 
-# Sites I find interesting
-- [Edward Tufte](https://www.edwardtufte.com/): author of the books _The Visual
-  Display of Quantitative Information_, _Envisioning Information_, _Visual 
-  Explanations: Images and Quantities, Evidence and Narrative_, _Beautiful 
-  Evidence_, and _Seeing with Fresh Eyes: Meaning, Space, Data, Truth_. 
-  These books single-handedly enamored me with statistics and data visualization, 
-  in particular with the elegance and clarity of well-communicated data. I cannot 
-  recommend these enough. 
+# Cool
 - [Enclose horse](https://enclose.horse): a cool puzzle game where you attempt to enclose a horse
   in the greatest possible area.
 
@@ -31,6 +25,8 @@ time thinking about good resources to learn mathematics, computer science, and
 plenty of other things. I think I would like to teach at some point in my life if
 the opportunity presents itself. Some of the resources I've found helpful or used
 are linked below.
+
+## Mathematics
 - [An Infinite Descent into Pure Mathematics](https://infinitedescent.xyz/) by Clive Newstead. 
 This is the standard text from which Carnegie Mellon teaches its introduction to proof based
 mathematics course. It has plenty of exercises and in my view, is a great starting point for
@@ -43,6 +39,15 @@ Professor Avigad is great and very passionate about the subject matter.
 - [Top 10 LaTeX Fonts](https://r2src.github.io/top10fonts/) A quick comparison of the 
 typesetting output of a few different fonts in LaTeX. Worth reading to get a sense of 
 different choices you can make to alter the appearance of your documents to your liking.
+
+## Other
+- [Edward Tufte](https://www.edwardtufte.com/): author of the books _The Visual
+  Display of Quantitative Information_, _Envisioning Information_, _Visual 
+  Explanations: Images and Quantities, Evidence and Narrative_, _Beautiful 
+  Evidence_, and _Seeing with Fresh Eyes: Meaning, Space, Data, Truth_. 
+  These books single-handedly enamored me with statistics and data visualization, 
+  in particular with the elegance and clarity of well-communicated data. I cannot 
+  recommend these enough.
 
 # Paneling
 - Anthrocon 2026 Furbanism and Transit. Hosted by myself, Delorean, Esker, Kezl. 

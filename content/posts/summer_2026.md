@@ -1,6 +1,7 @@
 +++
 title = "Summer 2026 Recap"
 author = "Aured"
+description = "An eventful summer with progress towards the future."
 published = 2026-09-28
 updated = 2026-12-17
 tags = ["Life", "Furry", "Anthrocon", "Transit"]

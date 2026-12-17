@@ -1,6 +1,7 @@
 +++
 title = "Seattle Retrospective"
 author = "Aured"
+description = "Seattle I am no longer in you"
 published = 2026-01-02
 updated = 2026-12-17
 tags = ["Transit", "Life", "Seattle"]

@@ -1,6 +1,7 @@
 +++
 title = "Panel retrospective"
 author = "Aured"
+description = "How my Anthrocon went."
 published = 2025-07-04
 updated = 2026-12-17
 tags = ["Furry", "Anthrocon", "Transit"]

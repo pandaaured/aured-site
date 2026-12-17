@@ -1,6 +1,7 @@
 +++
 title = "Fall Break Update"
 author = "Aured"
+description = "An update on how I've been doing lately."
 published = 2026-10-11
 updated = 2026-12-17
 tags = ["Life"]

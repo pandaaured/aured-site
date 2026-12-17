@@ -1,6 +1,7 @@
 +++
 title = "Planning my panel, part 2"
 author = "Aured"
+description = "Discussing my progress on the transit panel at AC25."
 published = 2025-06-21
 updated = 2026-12-17
 tags = ["Furry", "Anthrocon", "Transit"]

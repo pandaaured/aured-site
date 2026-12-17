@@ -1,10 +1,12 @@
 +++
 title = "Graduation"
 author = "Aured"
+description = "Is this relief? I am not sure."
 published = 2026-12-16
 updated = 2026-12-17
 tags = ["Life", "Math", "CS", "PL Theory", "AI"]
 +++
+
 Hello again! 
 
 I am excited to say that I have finally completed all of my requirements for graduation

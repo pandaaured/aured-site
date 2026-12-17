@@ -1,6 +1,7 @@
 +++
 title = "Planning my panel"
 author = "Aured"
+description = "Discussing my plans for the transit panel at AC25."
 published = 2025-06-01
 updated = 2026-12-17
 tags = ["Furry", "Anthrocon", "Transit"]

@@ -1,6 +1,7 @@
 +++
 title = "My First Post"
 author = "Aured"
+description = "Basically what you think it is."
 published = 2025-05-22
 updated = 2026-12-17
 tags = ["Life"]

@@ -1,12 +1,13 @@
 +++
 title = "About"
 author = "Aured"
+description = "A brief bio."
 published = 2025-05-23
-updated = 2026-12-14
+updated = 2026-12-17
 +++
 
-I am a student studying Mathematics and Computer Science at 
-[Carnegie Mellon University.](https://www.cmu.edu/)
+I am a graduate of [Carnegie Mellon University.](https://www.cmu.edu/) with a
+BS in Mathematical Sciences (though I am not yet in possession of my degree.)
 I enjoy learning in any discipline. My specialty is technical, but I have a fond
 appreciation for the humanities and my experiences growing up reading books and 
 loving history. I grew up speaking English and Spanish natively, I learned 
