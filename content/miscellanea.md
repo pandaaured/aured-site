@@ -1,7 +1,7 @@
 +++
 title = "Miscellanea"
 author = "Aured"
-description = "Anything else udner the sun."
+description = "Anything else under the sun."
 published = 2025-05-23
 updated = 2026-12-17
 +++
