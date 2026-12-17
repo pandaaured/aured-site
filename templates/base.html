@@ -4,6 +4,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}{{ site.title }}{% endblock %}</title>
+  <meta name="theme-color" content="#5c9cd4">
+  {% block meta_description %}{% if description is defined and description %}<meta name="description" content="{{ description }}">
+  <meta property="og:description" content="{{ description }}">{% elif summary is defined and summary %}{% set _summary_text = summary | striptags | trim %}{% if _summary_text %}<meta name="description" content="{{ _summary_text }}">
+  <meta property="og:description" content="{{ _summary_text }}">{% elif site.description %}<meta name="description" content="{{ site.description }}">
+  <meta property="og:description" content="{{ site.description }}">{% endif %}{% elif site.description %}<meta name="description" content="{{ site.description }}">
+  <meta property="og:description" content="{{ site.description }}">{% endif %}{% endblock %}
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:type" content="{% block og_type %}website{% endblock %}">
+  <meta property="og:title" content="{% block og_title %}{{ title | default(value=site.title) }}{% endblock %}">
+  {% block og_url %}{% if permalink is defined and permalink %}<meta property="og:url" content="{{ url_for(path=permalink) | safe }}">{% endif %}{% endblock %}
+  {% block meta_image %}{% if extra is defined and extra.image %}<meta property="og:image" content="{{ url_for(path=extra.image) | safe }}">
+  <meta name="twitter:card" content="summary_large_image">{% else %}<meta property="og:image" content="{{ url_for(path='/main/auredblep.png') | safe }}">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="{{ site.title }}">
+  <meta name="twitter:card" content="summary">{% endif %}{% endblock %}
+  {% block meta_extra %}{% endblock %}
   <script>
     (function () {
       var saved = localStorage.getItem("theme");
@@ -12,7 +29,7 @@
     })();
   </script>
   <link rel="stylesheet" href="/style.css">
-  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ site.url }}/feed.xml">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ url_for(path='/feed.xml') | safe }}">
 </head>
 <body>
   {% include "header.html" %}

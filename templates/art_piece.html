@@ -2,6 +2,18 @@
 
 {% block title %}{{ title }} — {{ site.title }}{% endblock %}
 
+{% block meta_description %}{% if description is defined and description %}<meta name="description" content="{{ description }}">
+  <meta property="og:description" content="{{ description }}">{% else %}{% set _art_notes = content | striptags | trim %}{% if _art_notes %}<meta name="description" content="{{ _art_notes }}">
+  <meta property="og:description" content="{{ _art_notes }}">{% elif extra.artist %}<meta name="description" content="Art by {{ extra.artist }}">
+  <meta property="og:description" content="Art by {{ extra.artist }}">{% elif site.description %}<meta name="description" content="{{ site.description }}">
+  <meta property="og:description" content="{{ site.description }}">{% endif %}{% endif %}{% endblock %}
+
+{% block meta_image %}{% if extra.image %}{% set og_img = resize_image(path=extra.image, width=1400) %}{% if og_img.url is ending_with(".webp") %}<meta property="og:image" content="{{ url_for(path=extra.image) | safe }}">{% else %}<meta property="og:image" content="{{ url_for(path=og_img.url) | safe }}">
+  <meta property="og:image:width" content="{{ og_img.width }}">
+  <meta property="og:image:height" content="{{ og_img.height }}">{% endif %}
+  <meta property="og:image:alt" content="{{ title }}">
+  <meta name="twitter:card" content="summary_large_image">{% else %}{{ super() }}{% endif %}{% endblock %}
+
 {% block content %}
 <section class="art-info-box" aria-label="Artwork details">
   <a class="aero-back-btn" href="/art/" aria-label="Back to Art" title="Back to Art">
