@@ -17,6 +17,7 @@ You don't like that it's not tail recursive? Fine. You'll get that in the next u
 
 While you're here... why not take a look at these sites? You may learn something cool!
 - [/blogroll](@/blogroll.md)
+- [/postroll](@/postroll.md)
 
 The above site(s, pending a future update) are [slash pages](https://slashpages.net/). Credit
 goes to [Videah](https://videah.net/) for giving me this idea.
