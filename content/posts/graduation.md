@@ -60,8 +60,8 @@ in lieu of several hundred/thousand (universities). As a result, people like Alp
 empowered to act both as immaturely as they want and as gangsters, wielding a power unlike
 many other mathematicians in human history have had: the authority to direct millions of
 dollars at will and prove problems that a year ago, many people thought would perhaps
-take decades to solve. Anyone who does not recognize that this gives him, as the person
-who decides what happens and announces it when it does, is blind. I never thought that the
+take decades to solve. Anyone who does not recognize that this gives him (as the person
+who decides what happens and announces it when it does) power is blind. I never thought that the
 announcement of these proofs would have elicited such a hollow reaction. But this is the
 world that we live in, and we must meet the moment together and not reject the reality
 because it is uncomfortable. I cannot personally bring myself to doubt every single
