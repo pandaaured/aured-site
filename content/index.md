@@ -15,11 +15,11 @@ fun fact 0 = 1
 ```
 You don't like that it's not tail recursive? Fine. You'll get that in the next update.
 
-While you're here... why not take a look at these sites? You may learn something cool!
+While you're here... why not take a look at these pages? You may learn something cool!
 - [/blogroll](@/blogroll.md)
 - [/postroll](@/postroll.md)
 
-The above site(s, pending a future update) are [slash pages](https://slashpages.net/). Credit
+The above pages are [slash pages](https://slashpages.net/). Credit
 goes to [Videah](https://videah.net/) for giving me this idea.
 
 I have the following colors: \
